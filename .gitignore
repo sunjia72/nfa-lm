@@ -1,0 +1,14 @@
+# Local build artifacts, model caches and machine-specific settings
+.lake/
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+.env.*
+.cache/
+*.py[cod]
+*.safetensors
+*.pt
+*.pth
+*.zip
+.DS_Store
